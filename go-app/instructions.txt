@@ -1,0 +1,12 @@
+# Go App - Run Instructions
+
+1. Navigate to the app folder:
+   cd go-app
+
+2. Build the Docker image:
+   docker build -t go-app .
+
+3. Run the container:
+   docker run -p 8080:8080 go-app
+
+4. Visit http://localhost:8080
